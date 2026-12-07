@@ -2,7 +2,7 @@
 
 This repository holds the signed Android app files for **Counterly**, the app shop owners use to run their Counterly shop. It contains no source code.
 
-**Install from the download page, not from this repository:** <https://shukorfahmi-portfolio.pages.dev/download/>
+**Install from the download page, not from this repository:** <https://counterly.com.my/download/>
 
 The download page has the install steps, what to expect on your phone, and when to stop and contact us.
 
